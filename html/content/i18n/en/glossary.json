@@ -1,0 +1,584 @@
+{
+  "Advice": {
+    "word": "Advice",
+    "definition": "Guidance or idea that helps someone do something good.",
+    "variations": [
+      "pieces of advice",
+      "advising"
+    ],
+    "emoji": "💬🧭"
+  },
+  "Afterward": {
+    "word": "Afterward",
+    "definition": "The time that comes after something has occurred.",
+    "variations": [
+      "later",
+      "afterward"
+    ],
+    "emoji": "🔜⏭️"
+  },
+  "Break": {
+    "word": "Break",
+    "definition": "A temporary pause from work or study to rest.",
+    "variations": [
+      "Rest",
+      "Break time"
+    ],
+    "emoji": "⏸️☕🛌"
+  },
+  "Infants": {
+    "word": "Infants",
+    "definition": "They are small children.",
+    "variations": [
+      "Infant"
+    ],
+    "emoji": "👶🧒"
+  },
+  "Reading": {
+    "word": "Reading",
+    "definition": "It is the activity of reading text or a book.",
+    "variations": [
+      "the reading",
+      "to read"
+    ],
+    "emoji": "📚👓"
+  },
+  "Suddenly": {
+    "word": "Suddenly",
+    "definition": "Something that happens unexpectedly and quickly.",
+    "variations": [
+      "suddenness",
+      "all of a sudden"
+    ],
+    "emoji": "⚡️💥"
+  },
+  "Text": {
+    "word": "Text",
+    "definition": "A word or information written in letters.",
+    "variations": [
+      "Texts",
+      "Writing"
+    ],
+    "emoji": "✍️📝"
+  },
+  "To remember": {
+    "word": "To remember",
+    "definition": "To recall something past again in the mind.",
+    "variations": [
+      "he remembered",
+      "they remembered",
+      "they are remembering"
+    ],
+    "emoji": "🧠🔁"
+  },
+  "Travel": {
+    "word": "Travel",
+    "definition": "The act of going a distance from one place to another.",
+    "variations": [
+      "they traveled",
+      "they travel"
+    ],
+    "emoji": "🧳🛤️"
+  },
+  "World Vision": {
+    "word": "World Vision",
+    "definition": "An international humanitarian organization that helps children and communities.",
+    "variations": [
+      "WorldVision",
+      "World Vision"
+    ],
+    "emoji": "🌍🤲🕊️"
+  },
+  "and": {
+    "word": "and",
+    "definition": "A conjunction that connects words or ideas; it means 'and'.",
+    "variations": [
+      "and also"
+    ],
+    "emoji": "➕🤝"
+  },
+  "animal": {
+    "word": "animal",
+    "definition": "Living creatures that are not human; for example, camel, cow, dog.",
+    "variations": [
+      "animal",
+      "animals"
+    ],
+    "emoji": "🐄🐕"
+  },
+  "area": {
+    "word": "area",
+    "definition": "It means a place or surrounding area.",
+    "variations": [
+      "areas"
+    ],
+    "emoji": "📍🌍"
+  },
+  "arrive": {
+    "word": "arrive",
+    "definition": "To reach a place.",
+    "variations": [
+      "he arrived",
+      "they arrived",
+      "having arrived"
+    ],
+    "emoji": "🎯📍✅"
+  },
+  "book": {
+    "word": "book",
+    "definition": "A collection of pages with written text that people use for reading.",
+    "variations": [
+      "books"
+    ],
+    "emoji": "📖📚"
+  },
+  "community": {
+    "word": "community",
+    "definition": "A group of people who live together in one place.",
+    "variations": [
+      "communities"
+    ],
+    "emoji": "🧑‍🤝‍🧑🏘️"
+  },
+  "danger": {
+    "word": "danger",
+    "definition": "A situation in which harm or something bad may occur.",
+    "variations": [
+      "dangers",
+      "dangerous"
+    ],
+    "emoji": "⚠️🚑"
+  },
+  "day": {
+    "word": "day",
+    "definition": "The time from morning to evening.",
+    "variations": [
+      "days",
+      "the day"
+    ],
+    "emoji": "🌞🕰️"
+  },
+  "disappear": {
+    "word": "disappear",
+    "definition": "To not be seen or not be found.",
+    "variations": [
+      "disappeared",
+      "has disappeared",
+      "disappearing"
+    ],
+    "emoji": "❓🌀"
+  },
+  "distance": {
+    "word": "distance",
+    "definition": "The length between two places.",
+    "variations": [
+      "distances",
+      "the distance"
+    ],
+    "emoji": "📏↔️"
+  },
+  "district": {
+    "word": "district",
+    "definition": "A small administrative division within the government's administrative structure.",
+    "variations": [
+      "districts"
+    ],
+    "emoji": "🗺️🏘️"
+  },
+  "dog": {
+    "word": "dog",
+    "definition": "It is a domestic animal that lives with humans.",
+    "variations": [
+      "dogs",
+      "the dog"
+    ],
+    "emoji": "🐕🐶"
+  },
+  "family": {
+    "word": "family",
+    "definition": "People such as a father, mother, children, etc., who live in the same house.",
+    "variations": [
+      "families",
+      "the family",
+      "their families"
+    ],
+    "emoji": "👪🏠"
+  },
+  "fear": {
+    "word": "fear",
+    "definition": "The emotion a person feels when they are afraid.",
+    "variations": [
+      "was afraid",
+      "were afraid",
+      "is afraid"
+    ],
+    "emoji": "😨😱"
+  },
+  "fell": {
+    "word": "fell",
+    "definition": "Went down from where it was; meaning it fell to the ground.",
+    "variations": [
+      "they fell",
+      "to fall",
+      "having fallen"
+    ],
+    "emoji": "⬇️💥"
+  },
+  "friend": {
+    "word": "friend",
+    "definition": "Someone you play with, talk to, and love.",
+    "variations": [
+      "friend",
+      "friends",
+      "friends"
+    ],
+    "emoji": "🤝😊"
+  },
+  "game": {
+    "word": "game",
+    "definition": "An activity or thing we play for fun.",
+    "variations": [
+      "game",
+      "games"
+    ],
+    "emoji": "🎲⚽"
+  },
+  "history": {
+    "word": "history",
+    "definition": "A narrative or information about the past or about people.",
+    "variations": [
+      "histories"
+    ],
+    "emoji": "📜🗣️"
+  },
+  "journey": {
+    "word": "journey",
+    "definition": "Traveling from one place to another.",
+    "variations": [
+      "journeys",
+      "the journey",
+      "the journeys"
+    ],
+    "emoji": "🧳🗺️🚶"
+  },
+  "land": {
+    "word": "land",
+    "definition": "The place on which we stand; the earth.",
+    "variations": [
+      "lands",
+      "terrestrial"
+    ],
+    "emoji": "🌍🌱"
+  },
+  "lesson": {
+    "word": "lesson",
+    "definition": "Something we learn at school or from a teacher.",
+    "variations": [
+      "lesson",
+      "lessons"
+    ],
+    "emoji": "📚🏫"
+  },
+  "most of the time": {
+    "word": "most of the time",
+    "definition": "It means 'many times'.",
+    "variations": [
+      "most of the time",
+      "many times"
+    ],
+    "emoji": "⏰🔁"
+  },
+  "opportunity": {
+    "word": "opportunity",
+    "definition": "A time or circumstance that helps something be accomplished.",
+    "variations": [
+      "opportunities"
+    ],
+    "emoji": "🚪✨"
+  },
+  "question": {
+    "word": "question",
+    "definition": "A question is something we ask to obtain information.",
+    "variations": [
+      "questions",
+      "the question"
+    ],
+    "emoji": "❓🤔"
+  },
+  "reading": {
+    "word": "reading",
+    "definition": "It is the ability or act of reading written text.",
+    "variations": [
+      "to read"
+    ],
+    "emoji": "👀📖"
+  },
+  "road": {
+    "word": "road",
+    "definition": "A place or path along which a person or a car travels.",
+    "variations": [
+      "roads",
+      "the road"
+    ],
+    "emoji": "🛣️➡️"
+  },
+  "side": {
+    "word": "side",
+    "definition": "It means one side or a direction.",
+    "variations": [
+      "on this side",
+      "on that side"
+    ],
+    "emoji": "➡️⬅️"
+  },
+  "sign": {
+    "word": "sign",
+    "definition": "A marker or indicator used to identify something or to provide direction.",
+    "variations": [
+      "signs",
+      "the sign",
+      "the signs"
+    ],
+    "emoji": "📍🔖🪧"
+  },
+  "skill": {
+    "word": "skill",
+    "definition": "An ability that helps to do something correctly.",
+    "variations": [
+      "skills"
+    ],
+    "emoji": "🧠💪"
+  },
+  "started": {
+    "word": "started",
+    "definition": "It means to start doing something.",
+    "variations": [
+      "starting",
+      "to start",
+      "they started"
+    ],
+    "emoji": "▶️🆕"
+  },
+  "sun": {
+    "word": "sun",
+    "definition": "The sun; the star that gives light and heat during the day.",
+    "variations": [
+      "the sun",
+      "sun"
+    ],
+    "emoji": "☀️🌞"
+  },
+  "support": {
+    "word": "support",
+    "definition": "Help provided to assist a person or a task.",
+    "variations": [
+      "supports",
+      "to support"
+    ],
+    "emoji": "🤝🛟"
+  },
+  "time": {
+    "word": "time",
+    "definition": "The time we use to do something.",
+    "variations": [
+      "time",
+      "times"
+    ],
+    "emoji": "⏰🕒"
+  },
+  "to be out of breath": {
+    "word": "to be out of breath",
+    "definition": "To be out of breath and exhausted due to a lot of running or work.",
+    "variations": [
+      "was out of breath",
+      "gets out of breath"
+    ],
+    "emoji": "😮‍💨😓"
+  },
+  "to come": {
+    "word": "to come",
+    "definition": "It means to arrive at a place.",
+    "variations": [
+      "came",
+      "having come",
+      "came"
+    ],
+    "emoji": "👣➡️"
+  },
+  "to descend": {
+    "word": "to descend",
+    "definition": "To come down from above to below.",
+    "variations": [
+      "Descend!",
+      "Descended"
+    ],
+    "emoji": "⬇️🪜"
+  },
+  "to go": {
+    "word": "to go",
+    "definition": "It is moving from one place to another.",
+    "variations": [
+      "he went",
+      "they went"
+    ],
+    "emoji": "🚶‍♂️➡️"
+  },
+  "to herd": {
+    "word": "to herd",
+    "definition": "Taking animals to the field to graze or to watch over them.",
+    "variations": [
+      "to herd",
+      "herded",
+      "herds"
+    ],
+    "emoji": "🐄🌿"
+  },
+  "to inform": {
+    "word": "to inform",
+    "definition": "Explaining or communicating something so that another person knows it.",
+    "variations": [
+      "informed",
+      "without letting them know",
+      "inform him"
+    ],
+    "emoji": "📣🗣️"
+  },
+  "to interrupt": {
+    "word": "to interrupt",
+    "definition": "To stop or bring to an end something in progress.",
+    "variations": [
+      "interrupted",
+      "interrupting"
+    ],
+    "emoji": "✋⛔"
+  },
+  "to know": {
+    "word": "to know",
+    "definition": "To know is to understand things with the mind.",
+    "variations": [
+      "he knew",
+      "they do not know",
+      "they know"
+    ],
+    "emoji": "🧠❗"
+  },
+  "to return": {
+    "word": "to return",
+    "definition": "It means going back to where one was after leaving.",
+    "variations": [
+      "he returned",
+      "they returned"
+    ],
+    "emoji": "↩️🔁"
+  },
+  "to say": {
+    "word": "to say",
+    "definition": "To express something in words.",
+    "variations": [
+      "he said",
+      "she says",
+      "he says"
+    ],
+    "emoji": "🗣️💬"
+  },
+  "to scamper up and around a tree": {
+    "word": "to scamper up and around a tree",
+    "definition": "To climb up a tree and move around on it quickly.",
+    "variations": [
+      "we scamper up and around a tree",
+      "he scampered up and around a tree"
+    ],
+    "emoji": "🧗‍♂️🌿"
+  },
+  "to see": {
+    "word": "to see",
+    "definition": "To see things with the eye.",
+    "variations": [
+      "he saw",
+      "they saw",
+      "they see"
+    ],
+    "emoji": "👀👁️"
+  },
+  "to start": {
+    "word": "to start",
+    "definition": "To start something means to begin doing it from the outset.",
+    "variations": [
+      "he started",
+      "they started"
+    ],
+    "emoji": "▶️🚀"
+  },
+  "to think": {
+    "word": "to think",
+    "definition": "It is remembering or organizing something in the mind.",
+    "variations": [
+      "thought",
+      "thinks"
+    ],
+    "emoji": "💭🧠"
+  },
+  "to understand": {
+    "word": "to understand",
+    "definition": "It is correctly comprehending something.",
+    "variations": [
+      "he understood",
+      "they understood",
+      "she understood"
+    ],
+    "emoji": "🧠✅"
+  },
+  "to use": {
+    "word": "to use",
+    "definition": "To put something to work or to use.",
+    "variations": [
+      "he used",
+      "they used",
+      "they are using"
+    ],
+    "emoji": "🛠️⚙️✋"
+  },
+  "to worry": {
+    "word": "to worry",
+    "definition": "A feeling of worry, tension, or anxiety about something.",
+    "variations": [
+      "worried",
+      "anxiety",
+      "were worried"
+    ],
+    "emoji": "😟⚠️"
+  },
+  "tree": {
+    "word": "tree",
+    "definition": "A large plant that grows on land, with branches and leaves.",
+    "variations": [
+      "trees"
+    ],
+    "emoji": "🌳🌿"
+  },
+  "village": {
+    "word": "village",
+    "definition": "A small settlement where people live; not a city.",
+    "variations": [
+      "village",
+      "villages"
+    ],
+    "emoji": "🏘️🌾"
+  },
+  "why": {
+    "word": "why",
+    "definition": "A question word meaning \"What is the reason?\"",
+    "variations": [
+      "for what reason"
+    ],
+    "emoji": "❓"
+  },
+  "word": {
+    "word": "word",
+    "definition": "A small unit used in speech or writing.",
+    "variations": [
+      "words"
+    ],
+    "emoji": "🗣️🔤"
+  }
+}
