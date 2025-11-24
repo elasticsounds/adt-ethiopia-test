@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Biruk and the Sun — Choose a format</title>
+  <meta name="description" content="Open the interactive storybook or the downloadable PDF for Biruk and the Sun." />
+  <link rel="icon" href="html/assets/favicon_io/favicon.ico" />
+    <style>
+      :root {
+        /* Bright, friendly palette to match html build */
+        --bg: #f8fafc;             /* slate-50 */
+        --bg-accent-1: #e0f2fe;    /* sky-100 */
+        --bg-accent-2: #fff7ed;    /* orange-50 */
+        --text: #0f172a;           /* slate-900 */
+        --muted: #475569;          /* slate-600 */
+        --blue: #2563eb;           /* blue-600 */
+        --blue-500: #3b82f6;
+        --yellow: #f59e0b;         /* amber-500 */
+        --green: #10b981;          /* emerald-500 */
+        --ring: #60a5fa66;         /* blue-400/40 */
+        --card-border: #e2e8f0;    /* slate-200 */
+        --shadow: 0 10px 20px rgba(2, 6, 23, .08), 0 2px 6px rgba(2, 6, 23, .06);
+      }
+
+      * { box-sizing: border-box; }
+      html, body { height: 100%; }
+      body {
+        margin: 0;
+        font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Noto Sans, Ubuntu, Cantarell, Helvetica Neue, Arial, "Apple Color Emoji", "Segoe UI Emoji";
+        color: var(--text);
+        background:
+          radial-gradient(800px 200px at 10% -5%, var(--bg-accent-1), transparent 60%),
+          radial-gradient(800px 260px at 95% 5%, var(--bg-accent-2), transparent 60%),
+          var(--bg);
+      }
+
+      /* playful confetti dots */
+      body::after {
+        content: "";
+        position: fixed; inset: 0; pointer-events: none; opacity: .35;
+        background-image:
+          radial-gradient(circle at 10px 10px, #93c5fd 2px, transparent 2px),
+          radial-gradient(circle at 30px 30px, #fde68a 2px, transparent 2px),
+          radial-gradient(circle at 50px 20px, #86efac 2px, transparent 2px);
+        background-size: 60px 60px, 80px 80px, 100px 100px;
+        mix-blend-mode: multiply;
+      }
+
+      .wrap {
+        min-height: 100dvh;
+        display: grid;
+        grid-template-rows: auto 1fr auto;
+      }
+
+      header {
+        padding: clamp(16px, 3vw, 28px) clamp(16px, 4vw, 40px);
+      }
+
+      .brand {
+        display: flex; align-items: center; gap: 12px; font-weight: 800;
+      }
+      .brand .logo {
+        width: 36px; height: 36px; border-radius: 12px;
+        display: grid; place-items: center; font-size: 20px;
+        background: linear-gradient(135deg, #93c5fd, #60a5fa);
+        color: white; box-shadow: 0 6px 14px #60a5fa55;
+      }
+      .brand .title { font-size: clamp(18px, 2.2vw, 22px); letter-spacing: .2px; }
+
+      main { padding: clamp(8px, 2vw, 24px); }
+
+      .intro { text-align: center; margin: 6px auto 20px; padding: 0 12px; }
+      .intro h1 { margin: 6px 0 4px; font-size: clamp(22px, 3vw, 34px); font-weight: 900; }
+      .intro p { margin: 0; color: var(--muted); }
+
+      .grid {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 420px));
+        gap: clamp(14px, 3vw, 28px);
+        justify-content: center;
+        align-items: stretch;
+        max-width: 980px; margin: 0 auto; padding: clamp(8px, 2vw, 12px);
+      }
+      @media (max-width: 860px) { .grid { grid-template-columns: minmax(0, 480px); } }
+      @media (max-width: 520px) { .grid { grid-template-columns: minmax(0, 1fr); } }
+
+      .card {
+        position: relative; display: grid; grid-template-rows: 1fr auto; place-items: center;
+        text-decoration: none; color: inherit; text-align: center; overflow: hidden;
+        background: #ffffff; border: 2px solid var(--card-border); border-radius: 24px;
+        box-shadow: var(--shadow); padding: 18px; aspect-ratio: 1/1;
+        transition: transform .2s ease, border-color .2s ease, box-shadow .2s ease;
+        isolation: isolate;
+      }
+      .card:hover { transform: translateY(-3px); border-color: #93c5fd; box-shadow: 0 16px 24px rgba(2,6,23,.12); }
+      .card:focus-visible { outline: none; box-shadow: 0 0 0 4px var(--ring), var(--shadow); }
+
+      /* colorful corner blob */
+      .card::before {
+        content: ""; position: absolute; top: -30%; right: -30%; width: 70%; height: 70%;
+        background: radial-gradient( circle at 30% 30%, #fde68a 0, #fcd34d 40%, transparent 60% ),
+                    radial-gradient( circle at 70% 70%, #93c5fd 0, #60a5fa 40%, transparent 60% );
+        transform: rotate(18deg); filter: blur(0.5px); opacity: .5; z-index: -1;
+      }
+
+      .badge {
+        position: absolute; top: 14px; left: 14px; font-weight: 700; font-size: 12px;
+        color: #1f2937; background: #e0f2fe; border: 1px solid #bae6fd; padding: 6px 10px;
+        border-radius: 999px; box-shadow: 0 2px 0 #93c5fd77;
+      }
+
+      .emoji { font-size: clamp(44px, 7vmin, 70px); margin-bottom: 8px; }
+      .title { font-size: clamp(18px, 2.4vmin, 22px); font-weight: 900; margin: 8px 0 6px; }
+      .desc { margin: 0; color: var(--muted); font-size: 14px; }
+
+      .cta {
+        display: inline-flex; align-items: center; gap: 8px; margin-top: 10px; font-weight: 700;
+        color: var(--blue);
+      }
+      .cta .arrow { transition: transform .2s ease; }
+      .card:hover .cta .arrow { transform: translateX(4px); }
+
+      footer { padding: 20px; text-align: center; color: var(--muted); }
+      .small { font-size: 13px; }
+    </style>
+  </head>
+  <body>
+    <div class="wrap">
+      <header>
+        <div class="brand" aria-label="Publication index">
+          <div class="logo" aria-hidden="true">🌈</div>
+          <div class="title">Biruk and the Sun</div>
+        </div>
+      </header>
+
+      <main>
+        <div class="intro">
+          <h1>Experience Biruk and the Sun</h1>
+          <p>Read the Ethiopian story online or grab the printable PDF version.</p>
+        </div>
+
+        <section class="grid" aria-label="Available formats">
+          <a class="card" href="html/sec_p1_s0.html" title="Open the updated interactive storybook">
+            <span class="badge" style="background:#fef3c7;border-color:#fde68a;box-shadow:0 2px 0 #fcd34d77">Interactive</span>
+            <div style="display:grid;place-items:center;padding:8px 8px 0">
+              <div class="emoji" aria-hidden="true">📖</div>
+              <div class="title">Interactive Storybook</div>
+              <p class="desc">Read Biruk and the Sun online with audio, navigation, and activities.</p>
+            </div>
+            <div style="padding:6px 0 8px">
+              <span class="cta" aria-hidden="true">Open <span class="arrow">→</span></span>
+            </div>
+          </a>
+
+          <a class="card" href="ethiopia.pdf" title="Download the Biruk and the Sun PDF" target="_blank" rel="noopener">
+            <span class="badge" style="background:#e9d5ff;border-color:#d8b4fe;box-shadow:0 2px 0 #c084fc77">PDF</span>
+            <div style="display:grid;place-items:center;padding:8px 8px 0">
+              <div class="emoji" aria-hidden="true">📄</div>
+              <div class="title">Ethiopian PDF Book</div>
+              <p class="desc">Download Biruk and the Sun as a static print layout (opens in a new tab).</p>
+            </div>
+            <div style="padding:6px 0 8px">
+              <span class="cta" aria-hidden="true">Open <span class="arrow">→</span></span>
+            </div>
+          </a>
+        </section>
+      </main>
+
+      <footer>
+        <p class="small">Tip: Cmd/Ctrl + Click a card to open in a new tab.</p>
+      </footer>
+    </div>
+  </body>
+</html>
